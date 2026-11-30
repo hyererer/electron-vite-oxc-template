@@ -1,0 +1,43 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "typescript", "unicorn", "oxc", "react"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off"
+  },
+  "options": {
+    "typeAware": true,
+    "typeCheck": true,
+    "reportUnusedDisableDirectives": "warn"
+  },
+  "env": {
+    "builtin": true
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/src/main/**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}",
+        "**/src/preload/**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}"
+      ],
+      "env": {
+        "node": true
+      }
+    },
+    {
+      "files": [
+        "**/src/preload/**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}",
+        "**/src/renderer/**/*.{js,mjs,cjs,ts,mts,cts,jsx,tsx}"
+      ],
+      "env": {
+        "browser": true
+      }
+    },
+    {
+      "files": ["**/tests/**/*"],
+      "plugins": ["vitest"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Git 自动判断文件是文本还是二进制，文本文件统一使用 LF 换行符检入检出
+* text=auto eol=lf
+
+# 针对批处理脚本文件，使用 LF 换行符检入，使用 CRLF 换行符检出
+*.bat text eol=crlf
+*.cmd text eol=crlf

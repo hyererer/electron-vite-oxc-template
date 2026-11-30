@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "sortImports": true,
+  "sortTailwindcss": {
+    "stylesheet": "src/renderer/src/assets/globals.css",
+    "functions": ["cn", "cva"]
+  },
+  "sortPackageJson": true,
+  "jsdoc": true
+}

@@ -1,0 +1,46 @@
+{
+  "name": "electron-vite-oxc-template",
+  "version": "1.0.0",
+  "description": "A modern Electron starter template built with electron-vite, powered by the Oxc toolchain and styled with Tailwind CSS.",
+  "homepage": "https://github.com/hyererer/electron-vite-oxc-template",
+  "author": "hyererer",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "postinstall": "install-electron && electron-builder install-app-deps",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "typecheck": "tsrs --build",
+    "test": "vitest run",
+    "preview": "electron-vite preview",
+    "dev": "electron-vite dev",
+    "build": "npm run typecheck && electron-vite build",
+    "build:unpack": "npm run build && electron-builder --dir",
+    "build:win": "npm run build && electron-builder --win",
+    "build:mac": "npm run build && electron-builder --mac",
+    "build:linux": "npm run build && electron-builder --linux"
+  },
+  "dependencies": {
+    "@electron-toolkit/utils": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^44.7.2",
+    "electron-builder": "^26.18.1",
+    "electron-vite": "^6.0.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "tsrs": "7.1.0-beta.tsrs5",
+    "vite": "^8.3.4",
+    "vitest": "^5.1.1"
+  },
+  "packageManager": "pnpm@12.23.0"
+}
