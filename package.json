@@ -21,10 +21,9 @@
     "build:mac": "npm run build && electron-builder --mac",
     "build:linux": "npm run build && electron-builder --linux"
   },
-  "dependencies": {
-    "@electron-toolkit/utils": "^4.0.0"
-  },
+  "dependencies": {},
   "devDependencies": {
+    "@electron-toolkit/utils": "^4.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
